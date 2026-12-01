@@ -3,7 +3,7 @@ import "./terminal.css";
 import Typewriter from 'typewriter-effect/dist/core';
 import AOS from 'aos';
 import "aos/dist/aos.css";
-import {Disc, Videography, Winter, TaroNeji, Travel, Piano, MyImage, Raleigh} from '../dynamic_div/dynamicDiv.js'
+import {Disc, Videography, Winter, TaroNeji, Travel, Piano, MyImage, Raleigh} from '../dynamic_div/dynamicDiv'
 import {Bacon, Lumpy, Bmo} from '../assets/index.js'
 
 const resume = 'https://rd.tooper.io/resume';

@@ -1,45 +1,83 @@
 // Navbar 
-export const SunImg = require('./slider/sun.png').default
-export const MoonImg = require('./slider/moon.png').default
+import SunImg from './slider/sun.png'
+import MoonImg from './slider/moon.png'
 
 // Terminal //
-export const TaroNejiImg = require('./terminal/taroneji.jpeg').default
-export const TravelImg = require('./terminal/travel.jpeg').default
-export const MeAudrey = require('./terminal/me_and_audrey.png').default
-export const Bacon = require('./terminal/bacon.mp3').default
-export const Lumpy = require('./terminal/lumpy.mp3').default 
-export const Bmo = require('./terminal/bmo.mp3').default
+import TaroNejiImg from './terminal/taroneji.jpeg'
+import TravelImg from './terminal/travel.jpeg'
+import MeAudrey from './terminal/me_and_audrey.png'
+import Bacon from './terminal/bacon.mp3'
+import Lumpy from './terminal/lumpy.mp3'
+import Bmo from './terminal/bmo.mp3'
 
 // videos //
-export const PianoMov = require('./terminal/piano.mp4').default
-export const SnowMov = require('./terminal/snow.mp4').default
-export const DiscMov = require('./terminal/disc.mp4').default
-export const VideographyMov = require('./terminal/videography.mp4').default
+import PianoMov from './terminal/piano.mp4'
+import SnowMov from './terminal/snow.mp4'
+import DiscMov from './terminal/disc.mp4'
+import VideographyMov from './terminal/videography.mp4'
 
 // Projects //
-export const AutoTab = require('./projects/autotab.png').default
-export const SiteImg = require('./projects/site.png').default
-export const Site2Img = require('./projects/site2.png').default
-export const GitImg = require('./projects/git.png').default
-export const UhpImg = require('./projects/uhp.png').default
-export const NaotImg = require('./projects/naot_logo.png').default
-export const NfcImg = require('./projects/nfc.png').default
-export const JournalImg = require('./projects/journal.png').default
-export const ClosetImg = require('./projects/closet.png').default
-export const LanImg = require('./projects/lan_remote.png').default
+import AutoTab from './projects/autotab.png'
+import SiteImg from './projects/site.png'
+import Site2Img from './projects/site2.png'
+import GitImg from './projects/git.png'
+import UhpImg from './projects/uhp.png'
+import NaotImg from './projects/naot_logo.png'
+import NfcImg from './projects/nfc.png'
+import JournalImg from './projects/journal.png'
+import ClosetImg from './projects/closet.png'
+import LanImg from './projects/lan_remote.png'
 
 // Resume //
-export const BitlyImg = require('./resume/bitly.png').default
-export const BashImg = require('./resume/bash.png').default
-export const ElectronImg = require('./resume/electron.png').default
-export const GoImg = require('./resume/gologo.png').default
-export const TsImg = require('./resume/typescript.png').default
-export const JavaImg = require('./resume/javalogo.png').default
-export const JsImg = require('./resume/jslogo.png').default
-export const NextImg = require('./resume/nextjs.png').default
-export const PyImg = require('./resume/pylogo.png').default
-export const ReactImg = require('./resume/reactlogo.png').default
-export const SqlImg = require('./resume/sql.png').default
-export const WakeImg = require('./resume/wake.png').default
-export const Wake2Img = require('./resume/wake2.png').default
-export const UsafImg = require('./projects/usaf.png').default
+import BitlyImg from './resume/bitly.png'
+import BashImg from './resume/bash.png'
+import ElectronImg from './resume/electron.png'
+import GoImg from './resume/gologo.png'
+import TsImg from './resume/typescript.png'
+import JavaImg from './resume/javalogo.png'
+import JsImg from './resume/jslogo.png'
+import NextImg from './resume/nextjs.png'
+import PyImg from './resume/pylogo.png'
+import ReactImg from './resume/reactlogo.png'
+import SqlImg from './resume/sql.png'
+import WakeImg from './resume/wake.png'
+import Wake2Img from './resume/wake2.png'
+import UsafImg from './projects/usaf.png'
+export {
+  SunImg,
+  MoonImg,
+  TaroNejiImg,
+  TravelImg,
+  MeAudrey,
+  Bacon,
+  Lumpy,
+  Bmo,
+  PianoMov,
+  SnowMov,
+  DiscMov,
+  VideographyMov,
+  AutoTab,
+  SiteImg,
+  Site2Img,
+  GitImg,
+  UhpImg,
+  NaotImg,
+  NfcImg,
+  JournalImg,
+  ClosetImg,
+  LanImg,
+  BitlyImg,
+  BashImg,
+  ElectronImg,
+  GoImg,
+  TsImg,
+  JavaImg,
+  JsImg,
+  NextImg,
+  PyImg,
+  ReactImg,
+  SqlImg,
+  WakeImg,
+  Wake2Img,
+  UsafImg,
+}

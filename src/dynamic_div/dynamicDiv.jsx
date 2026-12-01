@@ -1,6 +1,5 @@
 import "./dynamicDiv.css";
 import "aos/dist/aos.css";
-import "react-image-gallery/styles/css/image-gallery.css";
 import {TravelImg, MeAudrey, DiscMov, TaroNejiImg, SnowMov, PianoMov, VideographyMov} from "../assets/index.js"
 
 

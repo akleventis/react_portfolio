@@ -1,6 +1,6 @@
 Personal Portfolio
 ---
-Pre-AI website Built with **React 17** and deployed via Netlify
+Pre-AI website Built with **React 18** + **Vite** and deployed via Netlify
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/c893913c-2107-4340-bcdf-c3ebdc1b7401/deploy-status)](https://app.netlify.com/sites/leventisportfolio/deploys)
 
@@ -13,8 +13,6 @@ mise run setup   # secret-scanning hook + npm ci
 mise run dev
 ```
 Secrets: 1Password, **Dev** vault, item **`react_portfolio`** (`op inject -i .env.tpl -o .env`). Variables are listed in `.env.example`.
-
-**Exception to the runtime standard:** Create React App 4 (webpack 4) needs `--openssl-legacy-provider` on Node 17+, so every `react-scripts` command passes it. Moving to Vite removes the flag.
 
 **Features**
 - Light / dark mode
