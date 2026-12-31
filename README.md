@@ -12,7 +12,7 @@ mise install     # Node 24 (pinned in mise.toml)
 mise run setup   # secret-scanning hook + npm ci
 mise run dev
 ```
-Secrets: 1Password, **Dev** vault, item **`react_portfolio`** (`op inject -i .env.tpl -o .env`). Variables are listed in `.env.example`.
+No secrets needed.
 
 **Features**
 - Light / dark mode
